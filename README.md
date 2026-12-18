@@ -4,7 +4,7 @@
 I'm a <b>Backend Developer</b> who enjoys building reliable, scalable, and well-structured applications. 
 Right now, my main focus is on <b>cloud computing</b>, <b>machine learning</b>, and <b>game development</b>. 
 Beyond coding, I also enjoy creating <b>tech content</b>. As a quick learner and adaptive thinker, I love 
-working in collaborative environments, keep learning new things, and always values input from every team member.
+working in collaborative environments, keep learning new things, and always value input from every team member.
 </p>
 
 <p align="left">
