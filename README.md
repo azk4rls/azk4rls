@@ -1,6 +1,6 @@
 <h2 align="left">Hi there 👋, I'm M.Azkaril Delpiera</h2>
 
-<!-- <p align="left"> 
+<!-- <p align="left">
 I'm a <b>Backend Developer</b> who enjoys building reliable, scalable, and well-structured applications. 
 Right now, my main focus is on <b>cloud computing</b>, <b>machine learning</b>, and <b>game development</b>. 
 Beyond coding, I also enjoy creating <b>tech content</b>. As a quick learner and adaptive thinker, I love 
